@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: clipmint-studio
+    runtime: static
+    buildCommand: python3 build.py
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /*
+        name: Permissions-Policy
+        value: "display-capture=(self), camera=(), microphone=(), geolocation=()"
+      - path: /*
+        name: X-Frame-Options
+        value: DENY

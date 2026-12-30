@@ -1,0 +1,146 @@
+{
+  "Barlow-License.txt": {
+    "size": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  "BarlowCondensed_700Bold_Italic.ttf": {
+    "size": 106364,
+    "sha256": "3219b6922fc6d3ff63f553450b8c06902afbffe50174b51cbda8cd9790ab94a2"
+  },
+  "DMSans_400Regular.ttf": {
+    "size": 56344,
+    "sha256": "20ccb90498d8ca511bb0be31a74eccd5f29fbe1161852ef72781b703929e98ec"
+  },
+  "DMSans_700Bold.ttf": {
+    "size": 56268,
+    "sha256": "3764a2ce62fa95596c3315c1a0ca379e7cf827ed397c97fc036925b9b20b74dc"
+  },
+  "NotoSansDevanagari-Bold.ttf": {
+    "size": 237660,
+    "sha256": "77ad688cfe1dc55185bf4edb4db3c614202c65dd23a1463ad0e23fc52bcc9a5c"
+  },
+  "OFL.txt": {
+    "size": 4482,
+    "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+  },
+  "lib/aac-worker.js": {
+    "size": 932581,
+    "sha256": "d4e60010ff12b0ebc1c06e6866b1183542b36498396e6a1a1f94d992b5c0d968"
+  },
+  "lib/aac.js": {
+    "size": 1132902,
+    "sha256": "96c0ab5cf5522f58ca90879c931387b0c4db232e2bd480cf2fb342956ec8f8a8"
+  },
+  "lib/media.js": {
+    "size": 767157,
+    "sha256": "e3792bdb58f6ea8de3d74a30b380057661a7621447a54df21090a0b3c8da8d8b"
+  },
+  "lib/ort-00.bin": {
+    "size": 8388608,
+    "sha256": "5431c654215a588a671de09dd14ba656f97d7e4ddbec2b55dcd02f64d44a8f46"
+  },
+  "lib/ort-01.bin": {
+    "size": 8388608,
+    "sha256": "b2337fd466137fe0031fee7646fdd765e888e20eb0d507e23e00c0f36d0e9fd9"
+  },
+  "lib/ort-02.bin": {
+    "size": 4818803,
+    "sha256": "b870ce8426a85ac994ef80359c3a01cd79d01ae49cf19f8a98d24810bbc7b4f4"
+  },
+  "lib/ort-wasm-simd-threaded.jsep.mjs": {
+    "size": 44484,
+    "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9"
+  },
+  "lib/transformers.min.js": {
+    "size": 888173,
+    "sha256": "aa5002b70e789798da263f5f99c62bd3e8fcd0c119258a493c40c180648365fa"
+  },
+  "licenses/COPYING.LGPLv2.1": {
+    "size": 26517,
+    "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+  },
+  "licenses/LICENSE.md": {
+    "size": 4352,
+    "sha256": "e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8"
+  },
+  "licenses/aac.txt": {
+    "size": 16726,
+    "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+  },
+  "licenses/credits.txt": {
+    "size": 753,
+    "sha256": "8e3646f3cb20ffcdbfecd0cc301994560a122c57c46f800c45868c1d307f0323"
+  },
+  "licenses/mediabunny.txt": {
+    "size": 16726,
+    "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+  },
+  "licenses/noto.txt": {
+    "size": 5208,
+    "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+  },
+  "licenses/onnxruntime.txt": {
+    "size": 1073,
+    "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+  },
+  "licenses/transformers.txt": {
+    "size": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "licenses/whisper.txt": {
+    "size": 1063,
+    "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d"
+  },
+  "models/whisper-tiny/config.json": {
+    "size": 2243,
+    "sha256": "46aeea0a406afbeb563fc8e59ca10609203df4299af6a83f73752fef369efd2d"
+  },
+  "models/whisper-tiny/generation_config.json": {
+    "size": 3772,
+    "sha256": "f5c67e5a4f7102f8cb4d058bc95da276bbc19eeec997267c3bb0f25ef68facd1"
+  },
+  "models/whisper-tiny/onnx/decoder-00.bin": {
+    "size": 8388608,
+    "sha256": "984e3973a025930d62e3ac42150124d456d4e62482bd82f6d2db0da8174ab906"
+  },
+  "models/whisper-tiny/onnx/decoder-01.bin": {
+    "size": 8388608,
+    "sha256": "3db8205fe7507d2316ca48efebd236aba1b349eb3df665ec4ff2fdcf8e260ac0"
+  },
+  "models/whisper-tiny/onnx/decoder-02.bin": {
+    "size": 8388608,
+    "sha256": "51add062ba3c47f14f008f64d37f25784a08031c5ea48cdf6cce270db8bc7c50"
+  },
+  "models/whisper-tiny/onnx/decoder-03.bin": {
+    "size": 5564440,
+    "sha256": "55333e2408a16c156f9535262d17fcbd04a6937dcdccdbb64e2bd8dc459437c1"
+  },
+  "models/whisper-tiny/onnx/encoder_model_quantized.onnx": {
+    "size": 10097109,
+    "sha256": "d4397fbfed1975bb5dd1bedb748808367331c85293f54cbc927774728daec2b2"
+  },
+  "models/whisper-tiny/preprocessor_config.json": {
+    "size": 339,
+    "sha256": "a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d"
+  },
+  "models/whisper-tiny/tokenizer.json": {
+    "size": 2480466,
+    "sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+  },
+  "models/whisper-tiny/tokenizer_config.json": {
+    "size": 282683,
+    "sha256": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce"
+  },
+  "preview.jpg": {
+    "size": 248809,
+    "sha256": "7235a6b1308a65d93cc85ee8f7b01dba5a405293deb16e8e2554b1e7331f5374"
+  },
+  "preview.mp3": {
+    "size": 121364,
+    "sha256": "69eb260d97e0e407059ff35f3c5df58b2d59c1c34a6f009a9bdc7a637304a929"
+  },
+  "sample.mp4": {
+    "size": 390820,
+    "sha256": "33673d7d02beb8b1bf9808df89eabb09f91615b70e730af9d5a0feac30121bec"
+  }
+}

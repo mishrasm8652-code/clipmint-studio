@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClipMint — Create clips</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header><div class="bar">
+<a href="./" class="logo"><img src="mark.svg" width="36" height="36" alt="">ClipMint</a>
+<nav><button class="on" id="create"><i data-i="scissors"></i>Create</button><button id="library"><i data-i="folder"></i>My clips</button></nav>
+<div class="right"><button id="connect" aria-label="Share studio"><i data-i="link"></i><span>Share studio</span></button><button class="icon" id="help" aria-label="How it works"><i data-i="help"></i></button></div>
+</div></header>
+<main>
+<section id="studio">
+<form id="editor">
+<h1>Create clips<span>.</span></h1>
+<p class="intro">Turn long videos into captioned shorts right in your browser.</p>
+<div class="source" role="group" aria-label="Video source">
+<button type="button" class="chosen" id="youtube"><svg width="22" height="20" viewBox="0 0 24 20" aria-hidden="true"><rect x="0" y="2" rx="5" width="24" height="16" fill="#ff3544"/><path d="M10 6.5l6 3.5-6 3.5z" fill="white"/></svg>YouTube link</button>
+<button type="button" id="upload"><i data-i="upload"></i>Upload video</button></div>
+<div class="url" id="linkBox"><i data-i="link"></i><input id="url" type="text" aria-label="YouTube video URL" placeholder="Paste a YouTube link here" autocomplete="off" spellcheck="false"><button type="button" id="paste"><i data-i="paste"></i>Paste</button></div>
+<label hidden class="url" id="fileBox" for="file"><i data-i="upload"></i><span id="filename">Choose or drop a video file</span><b>Browse</b><input type="file" id="file" accept="video/*,.mkv,.mp4,.mov,.webm"></label>
+<div class="sourceHint" id="sourceHint">Share a playing YouTube tab with audio to capture a section.</div>
+<div class="grid">
+<label>Clip length<span class="select"><i data-i="clock"></i><select id="length"><option value="15">15 seconds</option><option value="30" selected>30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option><option value="90">90 seconds</option></select></span></label>
+<label>Number of clips<span class="select"><i data-i="layers"></i><select id="count"><option value="1">1 clip</option><option value="2">2 clips</option><option value="3" selected>3 clips</option><option value="4">4 clips</option><option value="5">5 clips</option><option value="6">6 clips</option></select></span></label>
+<label>Aspect ratio<span class="select"><i data-i="ratio"></i><select id="ratio"><option value="9:16">9:16 · Vertical</option><option value="16:9">16:9 · Landscape</option><option value="1:1">1:1 · Square</option></select></span></label>
+<label>Resolution<span class="select"><i data-i="res"></i><select id="quality"><option value="720">720p HD</option><option value="1080" selected>1080p Full HD</option><option value="2160">2160p 4K</option></select></span></label>
+</div>
+<div class="captionrow"><label class="cc" for="captions"><i data-i="cc"></i>Auto captions</label><button type="button" id="captionOptions" aria-label="Caption style and language"><span id="languageName">Auto-detect</span><i data-i="settings"></i></button><input type="checkbox" role="switch" id="captions" checked></div>
+<label class="speed" id="speedBox" for="fast">
+<span><strong>Fast mode</strong><small id="speedInfo">Caption only the selected clips</small></span>
+<input type="checkbox" role="switch" id="fast" aria-label="Fast mode" checked>
+</label>
+<button class="primary" id="generate"><i data-i="spark"></i>Generate clips</button>
+<div role="alert" id="error" hidden></div>
+<div class="footnote"><i data-i="shield"></i><span id="note">No installation · Videos stay on this device</span></div>
+</form>
+<aside>
+<div id="wave" aria-hidden="true"></div>
+<div class="stage" id="stage">
+<div id="preview">
+<img src="preview.jpg" alt="Sample podcast cover" id="cover"><video hidden muted playsinline id="video"></video>
+<div class="fade"></div>
+<div class="tag"><i data-i="eye"></i><span id="sample">Sample preview</span></div>
+<button class="icon" id="expand" aria-label="Expand preview"><i data-i="expand"></i></button>
+<div id="subtitle">MAKE EVERY<br><em>SECOND</em> COUNT</div>
+<div class="controls"><input id="seek" type="range" min="0" max="12" value="0" step=".01" aria-label="Preview time"><div><button class="icon" id="play" aria-label="Play preview"><i data-i="play"></i></button><span id="timer">0:00 <span>/ 0:12</span></span><button class="icon" id="mute" aria-label="Unmute preview"><i data-i="muted"></i></button></div></div>
+</div></div>
+<div id="meta"><i data-i="ratio"></i><span id="shape">9:16</span><b>·</b><span id="size">1080 × 1920</span><b>·</b>MP4</div>
+<button id="demo" type="button">Try the sample video</button>
+</aside>
+</section>
+<section id="projects" hidden><h1>My clips<span>.</span></h1><div id="items"></div></section>
+</main>
+<dialog id="modal"><button id="close" class="icon" aria-label="Close"><i data-i="close"></i></button><div id="content"></div></dialog>
+<template id="settings">
+<h2>Auto captions</h2><p>Choose the language spoken in the video and a highlight color for each word.</p>
+<label>Spoken language<span class="select"><select id="lang"><option value="auto">Auto-detect</option><option value="hi">Hindi</option><option value="en">English</option></select></span></label>
+<label>Caption highlights<span class="select"><select id="style"><option value="mint">Mint green</option><option value="gold">Golden yellow</option><option value="white">Plain white</option></select></span></label>
+<button class="primary" id="apply">Apply settings</button>
+</template>
+<template id="guide">
+<h2>Make clips in your browser</h2>
+<ol>
+<li>Use a video you own or have permission to clip. Select <strong>Upload video</strong> to choose a file on this device.</li>
+<li>For YouTube, paste the link and choose <strong>Capture YouTube tab</strong>. Open the video, use full screen and share just that tab with audio. Capture runs in real time. Protected content cannot be captured.</li>
+<li>Fast mode looks for active audio and pauses, then captions the selected clips. Switch it off to transcribe the entire recording. The first caption run loads about 62 MB. Review captions before sharing.</li>
+<li>Download finished videos and SRT files in <strong>My clips</strong>. A short source may yield fewer clips. The center crop can cut off subjects near an edge.</li>
+</ol>
+<p>Recent desktop Chrome or Edge works best. Mobile users can choose a file. Video and audio stay on this device. The app saves exports in this browser when space allows. Clearing browser data removes them.</p>
+<button id="okay" class="primary">Got it</button>
+</template>
+<template id="captureGuide">
+<h2>Capture a YouTube tab</h2>
+<p id="captureDuration"></p>
+<label>Recording time<span class="select"><select id="captureLength"></select></span></label>
+<ol>
+<li><a class="inlineLink" id="openYT" target="_blank" rel="noopener noreferrer">Open your video on YouTube</a>. Play the part you want in full screen, then return to ClipMint.</li>
+<li>Choose <strong>Select tab</strong> below. Select just the YouTube tab and turn on <strong>Share tab audio</strong>.</li>
+<li>Capture starts when you share. Use <strong>Stop sharing</strong> to finish early. Anything visible in that tab can appear in the clip.</li>
+</ol>
+<p>Use only footage you have permission to clip. A longer recording lets ClipMint choose highlights. Ads and protected playback can affect the result.</p>
+<button class="primary" id="startCapture">Select tab</button>
+<button class="secondary" id="useFile">Choose a file instead</button>
+</template>
+<script src="app.js"></script>
+</body></html>
